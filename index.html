@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  
+  <!-- Security Headers -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://formspree.io https://cdn.emailjs.com https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://formspree.io https://api.emailjs.com https://*.emailjs.com https://www.google-analytics.com; frame-src 'self' https://www.youtube.com https://youtube.com;">  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+  
+  <!-- Enhanced SEO Meta Tags -->
+  <meta name="description" content="Startuperschool guide étudiants, jeunes entrepreneurs et professionnels en reconversion vers le succès entrepreneurial : formations, coaching, réseau international.">
+  <meta name="keywords" content="entrepreneuriat, startup, formation entrepreneur, business model, MVP, pitch, école entrepreneuriat, formation startup, accompagnement entrepreneur, création entreprise, business plan">
+  <meta name="author" content="StartuperSchool">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://startuperschool.com/">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="StartuperSchool - École-action pour entrepreneurs">
+  <meta property="og:description" content="Transformez vos idées en entreprises rentables avec nos formations pratiques et un accompagnement personnalisé. Rejoignez notre communauté d'entrepreneurs ambitieux.">
+  <meta property="og:image" content="https://startuperschool.com/assets/images/logos/logo_startuper.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://startuperschool.com/">
+  <meta property="og:site_name" content="StartuperSchool">
+  <meta property="og:locale" content="fr_FR">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="StartuperSchool - École-action pour entrepreneurs">
+  <meta name="twitter:description" content="Transformez vos idées en entreprises rentables avec nos formations pratiques et un accompagnement personnalisé.">
+  <meta name="twitter:image" content="https://startuperschool.com/assets/images/logos/logo_startuper.png">
+  <meta name="twitter:site" content="@StartuperSchool">
+  
+  <!-- Enhanced Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "StartuperSchool",
+    "alternateName": "École-action pour entrepreneurs",
+    "url": "https://startuperschool.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://startuperschool.com/assets/images/logos/logo_startuper.png",
+      "width": 200,
+      "height": 200
+    },
+    "description": "École-action spécialisée dans la formation d'entrepreneurs. Formations pratiques en business model, MVP, pitch et création d'entreprise.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "TG"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+228-90-66-02-25",
+      "contactType": "customer service",
+      "email": "contact@startuperschool.com"
+    },
+    "sameAs": [
+      "https://www.facebook.com/Startuperschool",
+      "https://www.linkedin.com/company/startuperschool"
+    ],
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Formule Basic",
+        "price": "9.99",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      },
+      {
+        "@type": "Offer",
+        "name": "Formule Essentielle",
+        "price": "19.99",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      },
+      {
+        "@type": "Offer",
+        "name": "Formule Premium",
+        "price": "38.40",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      }
+    ]
+  }
+  </script>
+  <title>Startuperschool – Accélérateur entrepreneurial pour étudiants & pro</title>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-W705Z3P03N"></script>
+  <meta name="description" content="Startuperschool guide étudiants, jeunes entrepreneurs et professionnels en reconversion vers le succès entrepreneurial : formations, coaching, réseau international.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="shortcut icon" href="./assets/images/logos/logo_startuper.png" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <link href="css/style.css?v=1.2" rel="stylesheet">
+</head>
+<body>
+  <!-- Loader -->
+<div id="loader">
+  <div class="spinner"></div>
+</div>
+
+  <!-- Modal Inscription -->
+  <div class="modal fade" id="inscriptionModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content p-0" style="background:transparent;border:none;box-shadow:none;">
+      <div class="modal-body p-0" style="background:transparent;">
+        <div class="position-relative bg-white rounded-4 shadow-lg p-4 p-md-5 mx-auto" style="max-width: 900px; width: 95%;">
+          <button type="button" class="btn-close position-absolute end-0 top-0 m-3" data-bs-dismiss="modal" aria-label="Fermer"></button>
+          <h2 class="fw-bold mb-4 text-center text-dark">Inscription</h2>
+          <form id="formInscription" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <div class="row g-4">
+    <!-- Prénom -->
+    <div class="col-12 col-md-4">
+      <label for="prenom" class="form-label">Prénom *</label>
+      <input type="text" class="form-control" id="prenom" name="prenom" placeholder="ex: Hugues" required>
+    </div>
+    <!-- Nom -->
+    <div class="col-12 col-md-4">
+      <label for="nom" class="form-label">Nom *</label>
+      <input type="text" class="form-control" id="nom" name="nom" placeholder="ex: Bamassi" required>
+    </div>
+    <!-- Email -->
+    <div class="col-12 col-md-4">
+      <label for="email" class="form-label">Email *</label>
+      <input type="email" class="form-control" id="email" name="email" placeholder="ex: contact@orga-africa.com" required>
+    </div>
+    <!-- Téléphone -->
+    <div class="col-12 col-md-4">
+      <label for="telephone" class="form-label">Téléphone</label>
+      <input type="tel" class="form-control" id="telephone" name="telephone" placeholder="ex: +228 90 00 00 00">
+    </div>
+    <!-- Formule choisie -->
+    <div class="col-12 col-md-4">
+      <label for="formule" class="form-label">Formule choisie *</label>
+      <select id="formule" name="formule" class="form-select" required>
+        <option value="">Sélectionnez une formule</option>
+        <option value="Basic">Formule Basic</option>
+        <option value="Essentielle">Formule Essentielle</option>
+        <option value="Premium">Formule Premium</option>
+      </select>
+    </div>
+    <!-- Durée d'engagement -->
+    <div class="col-12 col-md-4">
+      <label for="duree" class="form-label">Durée d'engagement (mois)</label>
+      <input type="number" class="form-control" id="duree" name="duree" min="1" max="24" placeholder="ex: 3">
+    </div>
+    <!-- Code Promo (optionnel) -->
+    <div class="col-12 col-md-4">
+      <label for="code_promo" class="form-label">Code promo (optionnel)</label>
+      <input type="text" class="form-control" id="code_promo" name="code_promo" placeholder="Entrez un code promo si vous en avez un">
+    </div>
+    <!-- Motivation / Objectif -->
+    <div class="col-12">
+      <label for="motivation" class="form-label">Motivation / Objectif *</label>
+      <textarea id="motivation" name="motivation" rows="4" maxlength="500" class="form-control" placeholder="Décrivez brièvement vos objectifs entrepreneuriaux (10-500 caractères)" required></textarea>
+      <div class="form-text"><span id="motivationCount">0</span>/500 caractères</div>
+    </div>
+    <!-- RGPD / Conditions -->
+    <div class="col-12">
+      <div class="form-check">
+        <input class="form-check-input" type="checkbox" id="acceptConditions" name="acceptConditions" required>
+        <label class="form-check-label" for="acceptConditions">
+          J'accepte les <a href="#">conditions générales</a> et la <a href="#">politique de confidentialité</a>.
+        </label>
+      </div>
+    </div>
+    <!-- Message d'erreur/succès -->
+    <div class="col-12">
+      <div id="formMessage" class="d-none alert" role="alert"></div>
+    </div>
+    <!-- Bouton de soumission -->
+    <div class="col-12 text-center mt-3">
+      <button type="submit" id="submitBtn" class="btn btn-orange px-5 py-3 fw-bold rounded-pill">
+        <span class="submit-text">Valider mon inscription</span>
+        <span class="submit-loading d-none">
+          <span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span>
+          Envoi en cours...
+        </span>
+      </button>
+    </div>
+  </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+  <!-- Modal Cours -->
+  <div class="modal fade" id="coursModal" tabindex="-1" aria-labelledby="coursModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title fw-bold" id="coursModalLabel">Cours inclus dans la formule</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+      </div>
+      <div class="modal-body">
+        <div class="mb-3">
+          <input type="text" id="searchCours" class="form-control" placeholder="Rechercher un cours...">
+        </div>
+        <div id="coursCards" class="r
+        ow g-4"></div>
+        <div class="text-center mt-4">
+          <button class="btn btn-outline-dark rounded-pill px-4" data-bs-dismiss="modal">Retour aux formules</button> <br> <br>
+          <a href="#" class="btn btn-orange px-4 rounded-pill ms-2" data-bs-toggle="modal" data-bs-target="#inscriptionModal">Je m'inscris à cette offre</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+  <!-- Navigation -->
+  <!-- NAVBAR MODERNE -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-navbar shadow-sm sticky-top animate-on-scroll">
+  <div class="container-fluid">
+    <a class="navbar-brand logo-font" href="index.html">
+      <img src="./assets/images/logos/logo_startuper.png" alt="Logo StartuperSchool" style="height:230px;width:230px;object-fit:contain;border-radius:8px;">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link fw-bold" href="#accueil" style="text-decoration: none;">ACCUEIL</a></li>
+        <li class="nav-item"><a class="nav-link fw-bold" href="#parcours" style="text-decoration: none;">À PROPOS</a></li>
+        <li class="nav-item"><a class="nav-link fw-bold" href="#services" style="text-decoration: none;">SERVICES</a></li>
+        <li class="nav-item"><a class="nav-link fw-bold" href="#temoignages" style="text-decoration: none;">TEMOIGNAGES</a></li>
+        <li class="nav-item"><a class="nav-link fw-bold" href="#contact" style="text-decoration: none;">CONTACTEZ-NOUS</a></li>
+      </ul>
+      <a href="#" class="btn btn-orange ms-lg-3 fw-bold rounded-pill px-4" data-bs-toggle="modal" data-bs-target="#inscriptionModal">S'INSCRIRE</a>
+    </div>
+  </div>
+</nav>
+
+
+
+
+  <div class="main-content">
+  <!-- Hero Section -->
+  <!-- Hero Section premium et épurée -->
+<section class="hero-section animate-on-scroll">
+  <div class="container">
+    <div class="row align-items-center">
+      <!-- Texte à gauche -->
+      <div class="col-lg-6 mb-4 mb-lg-0">
+        <h1 class="fw-bold" style="font-size:2.7rem;letter-spacing:-1px;color:#222;">Startuperschool  Transformez votre idée en entreprise</h1>
+        <p class="lead mb-4" style="font-size:1.25rem;color:#444;">
+            Faire émerger une nouvelle génération d'entrepreneurs africains (et au-delà), en transformant les idées, les rêves et les doutes en entreprises concrètes, viables et innovantes, par l’apprentissage actif et l’action structurée.
+        </p>
+        <a href="#formules" class="btn btn-orange px-5 py-3" style="font-size:1.15rem;">Découvrir nos formules</a>
+      </div>
+      <!-- Vidéo à droite -->
+      <div class="col-lg-6">
+        <div class="video-container">
+            <img src="assets/images/contents/hero.jpg" alt="hero" class="img-fluid rounded-4 w-100" style="max-height:420px;object-fit:cover;" loading="lazy">      
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  <!-- Notre Mission Section -->
+  <section class="mission-section animate-on-scroll">
+  <div class="container">
+    <div class="row align-items-center gy-4">
+      <div class="col-md-6 mb-4 mb-md-0">
+        <h1 class="fw-bold mb-3" style="text-transform:uppercase;">Notre mission</h1>
+        <p class="fs-5 mb-4">
+          Offrir un parcours entrepreneurial complet basé sur l'apprentissage par la pratique, l'accompagnement de terrain, le mentorat, la formation continue, et l'intégration dans un réseau puissant.
+        </p>
+      </div>
+      <div class="col-md-6 text-center">
+        <img src="assets/images/contents/mission.jpeg" alt="Mission StartuperSchool" class="img-fluid rounded-4 shadow" style="max-width:440px;" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Formules Section -->
+  <!-- Section Formules Ultra Premium -->
+<section id="formules" class="pricing-section py-5 animate-on-scroll" style="background:#fff;">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-5" style="font-size:2.5rem;letter-spacing:-1px;color:#222;">Nos Formules</h2>
+    <div class="row justify-content-center align-items-stretch g-4">
+      <!-- Formule Basic -->
+      <div class="col-lg-4 col-md-6">
+        <div class="pricing-card" style="background:#fff;">
+          <h3 class="card-title text-center" style="font-size:1.4rem;font-weight:800;color:#222;">Basic</h3>
+          <div class="price text-center fw-bold" style="font-size:2.1rem;color:#FF7A00;">9,99€<span style="font-size:1rem;color:#222;">/mois</span></div>
+          <ul class="features-list my-4" style="margin-bottom:2.2rem;">
+            
+            <li>Découverte & immersion</li>
+            <li>1 masterclass d’introduction</li>
+            <li>Accès limité aux vidéos</li>
+            <li>Communauté publique</li>
+            <li>Services premium à la carte</li>
+          </ul>
+          <button class="btn btn-orange w-100" style="font-size:1.1rem;" data-bs-toggle="modal" data-bs-target="#inscriptionModal" data-formule="Basic">Choisir Basic</button>
+        </div>
+      </div>
+      <!-- Formule Essentielle (Populaire) -->
+      <div class="col-lg-4 col-md-6">
+        <div class="pricing-card essentielle" style="background:#fff;box-shadow:0 12px 48px rgba(255,122,0,0.09);border:2px solid #FF7A00;position:relative;">
+          <div class="badge" style="position:absolute;top: 5px;left:50%;transform:translateX(-50%);background:#FF7A00;color:#fff;font-size:1rem;font-weight:700;padding:8px 28px;border-radius:18px;box-shadow:0 2px 12px rgba(255,122,0,0.14);">Populaire</div> <br>
+          <h3 class="card-title text-center" style="font-size:1.4rem;font-weight:800;color:#222;">Essentielle</h3>
+          <div class="price text-center fw-bold" style="font-size:2.1rem;color:#FF7A00;">19,99€<span style="font-size:1rem;color:#222;">/mois</span></div>
+          <ul class="features-list my-4" style="margin-bottom:2.2rem;">
+            <li>Réductions jusqu’à 15% sur les événements partenaires</li>
+            <li>Accès illimité à toutes les vidéos</li>
+            <li>Ateliers pratiques en groupe</li>
+            <li>Coaching collectif mensuel</li>
+            <li>Communauté privée</li>
+            <li>Réductions sur services premium</li>
+            <li>Base de contacts d’entrepreneurs selon votre domaine</li>
+            
+          </ul>
+          <button class="btn btn-orange w-100" style="font-size:1.1rem;" data-bs-toggle="modal" data-bs-target="#inscriptionModal" data-formule="Essentielle">Choisir Essentielle</button>
+        </div>
+      </div>
+      <!-- Formule Premium -->
+      <div class="col-lg-4 col-md-6">
+        <div class="pricing-card" style="background:#fff;">
+          <h3 class="card-title text-center" style="font-size:1.4rem;font-weight:800;color:#222;">Premium</h3>
+          <div class="price text-center fw-bold" style="font-size:2.1rem;color:#FF7A00;">38,40€<span style="font-size:1rem;color:#222;">/mois</span></div>
+          <ul class="features-list my-4" style="margin-bottom:2.2rem;">
+            <li>Coaching individuel régulier</li>
+            <li>Suivi personnalisé</li>
+            <li>Réduction 50% sur services premium</li>
+            <li>Accès prioritaire aux événements</li>
+            <li>Opportunité de bourses & voyages professionels</li>
+            <li>Présentation aux investisseurs et partenaires sélectionnés</li>
+            <li>Réduction jusqu’à 25% sur les événements business partenaires</li>
+          </ul>
+          <button class="btn btn-orange w-100" style="font-size:1.1rem;" data-bs-toggle="modal" data-bs-target="#inscriptionModal" data-formule="Premium">Choisir Premium</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- SECTION COMMENT CA MARCHE MODERNE -->
+<section class="parcours-section py-5 bg-light animate-on-scroll" id="parcours">
+  <div class="container">
+    <h2 class="fw-bold text-center mb-5" style="font-size:2.2rem;color:#162447;">Comment ça marche ?</h2>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-3">
+        <div class="step-card">
+          <div class="step-icon"><i class="fas fa-user-check"></i></div>
+          <h5 class="fw-bold mb-2">1. Choisissez votre formule</h5>
+          <p>Sélectionnez l'offre adaptée à vos objectifs et inscrivez-vous en quelques clics.</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="step-card">
+          <div class="step-icon"><i class="fas fa-play"></i></div>
+          <h5 class="fw-bold mb-2">2. Apprenez et pratiquez</h5>
+          <p>Suivez nos modules vidéo, participez aux ateliers et réalisez des exercices concrets.</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="step-card">
+          <div class="step-icon"><i class="fas fa-users-cog"></i></div>
+          <h5 class="fw-bold mb-2">3. Bénéficiez d'un accompagnement</h5>
+          <p>Mentoring et retours personnalisés pour affiner votre projet.</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="step-card">
+          <div class="step-icon"><i class="fas fa-rocket"></i></div>
+          <h5 class="fw-bold mb-2">4. Lancez et développez</h5>
+          <p>Publiez votre MVP, testez-le et accédez à notre réseau pour accélérer votre croissance.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Section Services Premium à la Carte ultra moderne -->
+<section class="services-premium-section py-5 animate-on-scroll" id="services">
+  <div class="container">
+    <h2 class="fw-bold text-center mb-4" style="font-size:2.3rem;letter-spacing:-1px;color:#222;"> Services Premium à la Carte</h2>
+    <p class="text-center mb-5" style="color:#444;font-size:1.15rem;">
+      Des services à haute valeur ajoutée, accessibles à tous, avec des tarifs préférentiels selon votre formule.
+    </p>
+    <div class="row g-4 justify-content-center">
+      <!-- Service Card -->
+      <div class="col-md-4">
+        <div class="service-card shadow-sm">
+          <div class="service-icon"><i class="fas fa-user-tie"></i></div>
+          <h5 class="fw-bold mb-2">Coaching 1:1</h5>
+          <p class="mb-2">Pitch, vente, financement, stratégie</p>
+          <div class="service-pricing">
+            <span class="price-public">40€</span>
+            <span class="price-essentielle">32€</span>
+            <span class="price-premium">20€</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="service-card shadow-sm">
+          <div class="service-icon"><i class="fas fa-file-alt"></i></div>
+          <h5 class="fw-bold mb-2">Relecture Business Plan</h5>
+          <p class="mb-2">Analyse + conseil pro</p>
+          <div class="service-pricing">
+            <span class="price-public">40€</span>
+            <span class="price-essentielle">32€</span>
+            <span class="price-premium">20€</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="service-card shadow-sm">
+          <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+          <h5 class="fw-bold mb-2">Identité visuelle</h5>
+          <p class="mb-2">Logo + palette + charte graphique</p>
+          <div class="service-pricing">
+            <span class="price-public">100€</span>
+            <span class="price-essentielle">80€</span>
+            <span class="price-premium">50€</span>
+          </div>
+        </div>
+      </div>
+      <!-- Ajoute d'autres services ici -->
+    </div>
+    <div class="text-center mt-5">
+      <a href="#formules" class="btn btn-orange px-5 py-3 rounded-pill fw-bold">Voir toutes les formules</a>
+    </div>
+  </div>
+</section><br><br><br>
+
+
+  <!-- CTA Section -->
+  <section class="cta-section py-5 animate-on-scroll" style="text-align: center;"> <br>
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 mb-4 mb-md-0">
+          <h2 class="fw-bold" style="text-transform:uppercase; font-size:2.2rem;">
+            Prêt à commencer ?
+          </h2>
+          <p class="mb-4">Rejoignez-nous dès aujourd’hui et faites de votre idée un projet concret.</p>
+          <a href="#" class="btn btn-orange" data-bs-toggle="modal" data-bs-target="#inscriptionModal">Je m'inscris maintenant</a>
+        </div>
+        <div class="col-md-6 text-center">
+          <img src="https://images.unsplash.com/photo-1521737852567-6949f3f9f2b5?auto=format&fit=crop&w=400&q=80" alt="Entreprendre" class="img-fluid rounded-4" style="max-height:260px;object-fit:cover;" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- Section Entreprises partenaires ultra premium -->
+<section class="trusted-companies-section py-5 animate-on-scroll">
+  <div class="container">
+    <div class="text-center mb-4 text-uppercase fw-bold" style="font-size:1.1rem;letter-spacing:2px;color:#222;">
+      Ils nous font confiance
+    </div>
+    <div class="row justify-content-center align-items-center g-4">
+      <div class="col-6 col-md-3">
+        <div class="company-logo-card">
+          <img src="assets/images/logos/orga-logo.jpeg" alt="Orga Africa" class="img-fluid" loading="lazy">
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="company-logo-card">
+          <img src="assets/images/logos/w3.png" alt="ATD" class="img-fluid" loading="lazy">
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="company-logo-card">
+          <img src="assets/images/logos/NBBC.PNG" alt="TCC" class="img-fluid" loading="lazy">
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="company-logo-card">
+          <img src="assets/images/logos/deydey.jpg" alt="deydey" class="img-fluid" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  
+
+  <!-- Témoignages Clients Section ultra premium -->
+<section class="testimonials-section py-5 animate-on-scroll" style="background-color:#ffffff;" id="temoignages">
+  <div class="container">
+    <h2 class="fw-bold text-black text-center mb-2" style="text-transform:uppercase;font-size:2.2rem;">Témoignages clients</h2>
+    <p class="text-black text-center mb-5">Découvrez ce que nos clients disent de nous !</p>
+    <div class="row justify-content-center g-4">
+      <!-- Témoignage Card -->
+      <div class="col-md-4">
+        <div class="testimonial-card bg-dark text-white rounded-4 p-4 h-100 text-center shadow">
+          <img src="assets/images/testimonials/avatar.jpeg" alt="Marcus Kwadjo" class="rounded-circle mb-3" style="width:64px;" loading="lazy">
+          <div class="mb-2">
+            <span class="text-warning">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          </div>
+          <p class="mb-3 fst-italic">"J'ai terminé 1er à la demi-finale ce qui me donne la possibilité de faire un dernier pitch le 23 août avec 5 adversaires. 
+                                      Très sincèrement merci, merci pour le coaching, c'était précieux.
+                                      Vivement que vous lancé votre projet visant à aider les porteurs de projets.
+                                      Encore une fois merci startuperschool. "
+          </p>
+          <div class="fw-bold">Blaise Mouné </div>
+          <div style="font-size:0.95rem;">Entrepreneur et fondateur de Dey Dey</div>
+        </div>
+      </div>
+            <div class="col-md-4">
+        <div class="testimonial-card bg-dark text-white rounded-4 p-4 h-100 text-center shadow">
+          <img src="assets/images/testimonials/chaminade.png" alt="Barnabé Akakpo" class="rounded-circle mb-3" style="width:64px;" loading="lazy">
+          <div class="mb-2">
+            <span class="text-warning">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          </div>
+          <p class="mb-3 fst-italic">"Bonjour chef , merci pour l’accompagnement smart que tu nous a fait hier , sans toi nous n’aurions peu appréhender les points saillants de notre pitch day et avoir une chance de sortir à la meilleur place  durant ce hackathon  "</p>
+          <div class="fw-bold">Chaminade Dondah</div>
+          <div style="font-size:0.95rem;">Jeune dynamique, Community manager  , web développeur</div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="testimonial-card bg-dark text-white rounded-4 p-4 h-100 text-center shadow">
+          <img src="assets/images/testimonials/avatar.jpeg" alt="Belynda Ama" class="rounded-circle mb-3" style="width:64px;" loading="lazy">
+          <div class="mb-2">
+            <span class="text-warning">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          </div>
+          <p class="mb-3 fst-italic">"Bonjour chef Merci beaucoup pour le travaille accomplit . Grâce à toi aujourd’hui nous comprenons notre business mieux que j’avait avec une restructuration et une organisation concrète de cette activité ."</p>
+          <div class="fw-bold">Mr GD RAZZAK</div>
+          <div style="font-size:0.95rem;">CEO NBBC </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- FAQ Section -->
+  <section class="py-5 bg-white animate-on-scroll" id="faq">
+    <div class="container">
+      <h2 class="fw-bold text-center mb-2" style="text-transform:uppercase;font-size:2.2rem;">FAQS</h2>
+      <p class="text-center mb-5">Découvrez les réponses aux questions les plus fréquentes sur StartuperSchool.</p>
+      <div class="accordion" id="faqAccordion">
+        <div class="accordion-item mb-3">
+          <h2 class="accordion-header" id="faq1-heading">
+            <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1" style="transition:background 0.2s;">
+              Qu'est-ce que StartuperSchool ?
+            </button>
+            <script>
+            document.addEventListener('DOMContentLoaded', function() {
+                // Fonction pour gérer le style orange sur ouverture/fermeture d'une FAQ
+                function setupFaqButtonColor(faqId) {
+                var collapse = document.getElementById(faqId);
+                var btn = document.querySelector('#' + faqId + '-heading .accordion-button');
+                if (collapse && btn) {
+                  collapse.addEventListener('show.bs.collapse', function() {
+                  btn.style.background = '#FF7A00';
+                  btn.style.color = '#fff';
+                  });
+                  collapse.addEventListener('hide.bs.collapse', function() {
+                  btn.style.background = '';
+                  btn.style.color = '';
+                  });
+                  // État initial si déjà ouvert
+                  if (collapse.classList.contains('show')) {
+                  btn.style.background = '#FF7A00';
+                  btn.style.color = '#fff';
+                  }
+                }
+                }
+                // Appliquer à toutes les FAQ
+                ['faq1', 'faq2', 'faq3', 'faq4', 'faq5'].forEach(setupFaqButtonColor);
+            });
+            </script>
+          </h2>
+          <div id="faq1" class="accordion-collapse collapse show" aria-labelledby="faq1-heading" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              StartuperSchool est une école-action dédiée à la transformation d’idées en entreprises. Nous offrons des formations pratiques et des ressources pour aider les entrepreneurs à réussir. Rejoignez-nous pour donner vie à votre projet.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item mb-3">
+          <h2 class="accordion-header" id="faq2-heading">
+            <button class="accordion-button fw-bold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+              Comment s'inscrire ?
+            </button>
+          </h2>
+          <div id="faq2" class="accordion-collapse collapse" aria-labelledby="faq2-heading" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Pour vous inscrire rapidement, cliquez sur le bouton "Choisir cette formule" sous l'offre de votre choix. Le formulaire d'inscription s'ouvrira avec la formule préremplie. Remplissez les autres champs et validez pour recevoir votre confirmation par email.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item mb-3">
+          <h2 class="accordion-header" id="faq3-heading">
+            <button class="accordion-button fw-bold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+              Quels sont les tarifs ?
+            </button>
+          </h2>
+          <div id="faq3" class="accordion-collapse collapse" aria-labelledby="faq3-heading" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Nos formules (Basic, Essentielle, Premium) sont disponibles respectivement à 9,99€, 19,99€ et 38,40€ par mois. Vous pouvez vous engager pour une durée minimale d'un mois, puis ajuster votre abonnement chaque mois.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item mb-3">
+          <h2 class="accordion-header" id="faq4-heading">
+            <button class="accordion-button fw-bold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+              Y a-t-il un essai ?
+            </button>
+          </h2>
+          <div id="faq4" class="accordion-collapse collapse" aria-labelledby="faq4-heading" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Oui, nous offrons une période d’essai pour certaines de nos formules. Cela vous permet de tester nos services avant de vous engager. Renseignez-vous lors de votre inscription.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item mb-3">
+          <h2 class="accordion-header" id="faq5-heading">
+            <button class="accordion-button fw-bold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+              Comment contacter le support ?
+            </button>
+          </h2>
+          <div id="faq5" class="accordion-collapse collapse" aria-labelledby="faq5-heading" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Vous pouvez nous contacter via le formulaire sur notre page de contact. Nous répondons généralement dans les 24 heures. N’hésitez pas à poser toutes vos questions.
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-5">
+        <h4 class="fw-bold text-uppercase mb-2" style="letter-spacing:1px;">D'autres questions?</h4>
+        <p>Nous sommes là pour vous aider.</p>
+        <a href="#contact" class="btn btn-orange px-4 rounded-pill">Contact</a>
+      </div>
+    </div>
+  </section>
+
+ 
+
+  <!-- Footer ultra épuré style "Sologan Company" -->
+<footer class="footer-minimal bg-navbar text-white pt-5 pb-3">
+  <div class="container">
+    <div class="row gy-4 align-items-start">
+      <div class="col-md-2 col-12 mb-4 mb-md-0">
+        <center><img src="./assets/images/logos/logo_startuper.png" alt="Logo StartuperSchool" style="height:80px;"></center>
+        <div class="mt-2" style="font-size:0.95rem;letter-spacing:2px;"></div>
+      </div>
+      <div class="col-md-2 col-6 mb-4 mb-md-0">
+        <ul class="footer-list">
+          <li><a href="#formules" style="text-decoration: none; color: #ffffff;">Formules</a></li>
+          <li><a href="#parcours" style="text-decoration: none; color: #ffffff;">À propos</a></li>
+          <li><a href="#services" style="text-decoration: none; color: #ffffff;">Services</a></li>
+          
+        </ul>
+      </div>
+      <div class="col-md-2 col-6 mb-4 mb-md-0">
+        <ul class="footer-list">
+          <li><a href="#services" style="text-decoration: none; color: #ffffff;">Services</a></li>
+          <li><a href="#" onclick="showComingSoon(event)" style="text-decoration: none; color: #ffffff;">Thèmes</a></li>
+          <li><a href="#faq" style="text-decoration: none; color: #ffffff;">FAQ</a></li>
+        </ul>
+      </div>
+      
+      <div class="col-md-2 col-6 mb-4 mb-md-0">
+        <ul class="footer-list">
+          <li><a href="#" onclick="showComingSoon(event)" style="text-decoration: none; color: #ffffff;">À propos</a></li>
+          <li><a href="#" onclick="showComingSoon(event)" style="text-decoration: none; color: #ffffff;">Contact</a></li>
+          <li><a href="#" onclick="showComingSoon(event)" style="text-decoration: none; color: #ffffff;">Ressources</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-2 col-6 mb-4 mb-md-0">
+        <ul class="footer-list">
+          <li><a href="#services" style="text-decoration: none; color: #ffffff;">Supports</a></li>
+          <li><a href="#" onclick="showComingSoon(event)" style="text-decoration: none; color: #ffffff;">Showcases</a></li>
+          <li><a href="#" onclick="showComingSoon(event)" style="text-decoration: none; color: #ffffff;">Tickets</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="row justify-content-center">
+  <div class="col-12">
+    <div class="footer-contact d-flex flex-column flex-md-row align-items-center justify-content-center gap-3 py-2">
+      <div>
+        <i class="fas fa-envelope me-2"></i>
+        <a href="mailto:contact@startuperschool.com" class="footer-link">contact@startuperschool.com</a>
+      </div>
+      <span class="d-none d-md-inline" style="color:#FF7A00;font-weight:700;">|</span>
+      <div>
+        <i class="fas fa-phone me-2"></i>
+        <a href="tel:+22870734745" class="footer-link">+228 70 73 47 45</a>
+      </div>
+    </div>
+  </div>
+</div>
+    <hr class="footer-separator my-4">
+    <div class="footer-social text-center mb-3">
+      <a href="#" onclick="showComingSoon(event)" style="text-decoration: none;" aria-label="Facebook" class="mx-2" style="color:#fff;font-size:1.3rem;">
+      <i class="fab fa-facebook-f"></i>
+      </a>
+      <a href="#"  onclick="showComingSoon(event)" style="text-decoration: none;" aria-label="Instagram" class="mx-2" style="color:#fff;font-size:1.3rem;">
+      <i class="fab fa-instagram"></i>
+      </a>
+      <a href="#" onclick="showComingSoon(event)" style="top: none;" aria-label="LinkedIn" class="mx-2" style="color:#fff;font-size:1.3rem;">
+      <i class="fab fa-linkedin-in"></i>
+      </a>
+    </div>
+    <div class="footer-copyright text-center small text-muted" style="color:#ffffff;">
+      &copy;Copyright. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+
+  <button id="scrollTopBtn" class="btn btn-orange" style="position:fixed;bottom:32px;right:24px;display:none;z-index:999;">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  function revealOnScroll() {
+    document.querySelectorAll('.animate-on-scroll').forEach(function(el){
+      const rect = el.getBoundingClientRect();
+      if(rect.top < window.innerHeight - 60){
+        el.classList.add('visible');
+      }
+    });
+  }
+  window.addEventListener('scroll', revealOnScroll);
+  revealOnScroll();
+});
+</script>
+<script>
+window.addEventListener("load", function() {
+  document.getElementById("loader").style.opacity = "0";
+  setTimeout(function(){
+    document.getElementById("loader").style.display = "none";
+  }, 500);
+});
+</script>
+<script>
+const toggler = document.querySelector('.modern-toggler');
+const nav = document.querySelector('.modern-nav');
+toggler.addEventListener('click', function() {
+  nav.classList.toggle('open');
+});
+document.querySelectorAll('.modern-nav .nav-link').forEach(function(link){
+  link.addEventListener('click', function(){
+    nav.classList.remove('open');
+  });
+});
+window.addEventListener('resize', function() {
+  if(window.innerWidth > 991) nav.classList.remove('open');
+});
+</script>
+<script>
+function showComingSoon(event) {
+  event.preventDefault();
+  alert("Cette fonctionnalité n'est pas encore disponible.");
+}
+</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-W705Z3P03N');
+</script>
+</body>
+
+</html>
